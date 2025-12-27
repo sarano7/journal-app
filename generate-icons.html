@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Ícones - Journal 2026</title>
+    <style>
+        body {
+            font-family: 'Playfair Display', serif;
+            background: #FAF8F5;
+            padding: 40px;
+            text-align: center;
+        }
+        canvas {
+            border: 1px solid #E8E6E3;
+            margin: 20px;
+            background: #F5F3F0;
+        }
+        button {
+            background: #2C2C2C;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 10px;
+            font-family: 'Cormorant Garamond', serif;
+        }
+        button:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <h1>Gerador de Ícones PWA</h1>
+    <p>Clique nos botões abaixo para gerar e descarregar os ícones necessários.</p>
+    
+    <div>
+        <canvas id="icon192" width="192" height="192"></canvas>
+        <canvas id="icon512" width="512" height="512"></canvas>
+    </div>
+    
+    <div>
+        <button onclick="generateIcon(192)">Gerar icon-192.png</button>
+        <button onclick="generateIcon(512)">Gerar icon-512.png</button>
+    </div>
+
+    <script>
+        function generateIcon(size) {
+            const canvas = document.createElement('canvas');
+            canvas.width = size;
+            canvas.height = size;
+            const ctx = canvas.getContext('2d');
+            
+            // Fundo
+            ctx.fillStyle = '#F5F3F0';
+            ctx.fillRect(0, 0, size, size);
+            
+            // Texto "J"
+            ctx.fillStyle = '#2C2C2C';
+            ctx.font = `bold ${size * 0.6}px 'Playfair Display', serif`;
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText('J', size / 2, size / 2);
+            
+            // Descarregar
+            canvas.toBlob(function(blob) {
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `icon-${size}.png`;
+                a.click();
+                URL.revokeObjectURL(url);
+            });
+        }
+        
+        // Mostrar previews
+        window.onload = function() {
+            const canvas192 = document.getElementById('icon192');
+            const canvas512 = document.getElementById('icon512');
+            const ctx192 = canvas192.getContext('2d');
+            const ctx512 = canvas512.getContext('2d');
+            
+            // Preview 192
+            ctx192.fillStyle = '#F5F3F0';
+            ctx192.fillRect(0, 0, 192, 192);
+            ctx192.fillStyle = '#2C2C2C';
+            ctx192.font = 'bold 115px "Playfair Display", serif';
+            ctx192.textAlign = 'center';
+            ctx192.textBaseline = 'middle';
+            ctx192.fillText('J', 96, 96);
+            
+            // Preview 512
+            ctx512.fillStyle = '#F5F3F0';
+            ctx512.fillRect(0, 0, 512, 512);
+            ctx512.fillStyle = '#2C2C2C';
+            ctx512.font = 'bold 307px "Playfair Display", serif';
+            ctx512.textAlign = 'center';
+            ctx512.textBaseline = 'middle';
+            ctx512.fillText('J', 256, 256);
+        };
+    </script>
+</body>
+</html>
+

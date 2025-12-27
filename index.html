@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <head>
+        <link rel="manifest" href="manifest.json">
+        <meta charset="UTF-8">
+        <title>Journal 2026</title>
+        <link rel="stylesheet" href="style.css">
+    </head>    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Journal pessoal 2026 - Planner digital minimalista e elegante">
+    <meta name="theme-color" content="#F5F3F0">
+    <title>journal 2026</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Cormorant+Garamond:wght@300;400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Homepage -->
+    <div id="homepage" class="page active">
+        <div class="homepage-container">
+            <div class="title-section">
+                <p class="planner-label">PLANNER</p>
+                <h1 class="main-title">Bullet Journal</h1>
+            </div>
+            
+            <div class="menu-grid">
+                <div class="menu-card" data-page="goals-menu">
+                    <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="12" cy="12" r="10"/>
+                        <circle cx="12" cy="12" r="6"/>
+                        <circle cx="12" cy="12" r="2"/>
+                    </svg>
+                    <span class="menu-label">GOALS</span>
+                </div>
+                
+                <div class="menu-card" data-page="finance">
+                    <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                    </svg>
+                    <span class="menu-label">FINANCE</span>
+                </div>
+                
+                <div class="menu-card" data-page="tracker-months">
+                    <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                        <line x1="16" y1="2" x2="16" y2="6"/>
+                        <line x1="8" y1="2" x2="8" y2="6"/>
+                        <line x1="3" y1="10" x2="21" y2="10"/>
+                    </svg>
+                    <span class="menu-label">TRACKER</span>
+                </div>
+                
+                <div class="menu-card" data-page="vault">
+                    <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                    </svg>
+                    <span class="menu-label">VAULT</span>
+                </div>
+                
+                <div class="menu-card" data-page="books">
+                    <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                    </svg>
+                    <span class="menu-label">BOOKS</span>
+                </div>
+                
+                <div class="menu-card" data-page="notes">
+                    <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                        <polyline points="14 2 14 8 20 8"/>
+                        <line x1="16" y1="13" x2="8" y2="13"/>
+                        <line x1="16" y1="17" x2="8" y2="17"/>
+                        <polyline points="10 9 9 9 8 9"/>
+                    </svg>
+                    <span class="menu-label">NOTES</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Goals Menu Page -->
+    <div id="goals-menu" class="page">
+        <div class="page-header">
+            <button class="back-button" onclick="navigateToHome()">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7"/>
+                </svg>
+            </button>
+            <h2 class="page-title">GOALS</h2>
+        </div>
+        <div class="page-content">
+            <div class="goals-grid">
+                <div class="goal-card" data-page="big-goals">
+                    <h3>Big Goals</h3>
+                </div>
+                <div class="goal-card" data-page="small-goals">
+                    <h3>Small Goals</h3>
+                </div>
+                <div class="goal-card" data-page="todo-list">
+                    <h3>To do List</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Big Goals Page -->
+    <div id="big-goals" class="page">
+        <div class="page-header">
+            <button class="back-button" onclick="navigateToPage('goals-menu')">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7"/>
+                </svg>
+            </button>
+            <h2 class="page-title">Big Goals</h2>
+        </div>
+        <div class="page-content">
+            <div class="toolbar">
+                <button class="toolbar-btn" onclick="formatText('bold')" title="Negrito">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 4h8a4 4 0 0 1 4 4 4 4 0 0 1-4 4H6zM6 12h9a4 4 0 0 1 4 4 4 4 0 0 1-4 4H6z"/>
+                    </svg>
+                </button>
+                <select class="toolbar-select" onchange="formatText('fontSize', this.value)" title="Tamanho">
+                    <option value="">Tamanho</option>
+                    <option value="1">Pequeno</option>
+                    <option value="3">Normal</option>
+                    <option value="5">Grande</option>
+                    <option value="7">Muito Grande</option>
+                </select>
+                <input type="color" class="toolbar-color" onchange="formatText('foreColor', this.value)" title="Cor do texto" value="#2C2C2C">
+                <div class="toolbar-divider"></div>
+                <button class="toolbar-btn" onclick="formatText('justifyLeft')" title="Alinhar à Esquerda">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="3" y1="12" x2="15" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="formatText('justifyCenter')" title="Alinhar ao Centro">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="6" y1="12" x2="18" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="formatText('justifyRight')" title="Alinhar à Direita">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="9" y1="12" x2="21" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+                <div class="toolbar-divider"></div>
+                <button class="toolbar-btn" onclick="insertTable()" title="Inserir Tabela">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2"/>
+                        <line x1="9" y1="3" x2="9" y2="21"/>
+                        <line x1="15" y1="3" x2="15" y2="21"/>
+                        <line x1="3" y1="9" x2="21" y2="9"/>
+                        <line x1="3" y1="15" x2="21" y2="15"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="insertChecklist()" title="Lista de Tarefas">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 11l3 3L22 4"/>
+                        <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+                    </svg>
+                </button>
+                <div class="toolbar-divider"></div>
+                <button class="toolbar-btn" onclick="openShapeDialog('square')" title="Quadrado">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('rectangle')" title="Retângulo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="6" width="18" height="12" rx="1"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('circle')" title="Círculo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="9"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('ellipse')" title="Elipse">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <ellipse cx="12" cy="12" rx="9" ry="6"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('triangle')" title="Triângulo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L2 22h20L12 2z"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('diamond')" title="Losango">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L22 12L12 22L2 12Z"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('star')" title="Estrela">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L14.5 8.5L21 9.5L16 14L17.5 20.5L12 17L6.5 20.5L8 14L3 9.5L9.5 8.5Z"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('line')" title="Linha">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="notes-container" id="big-goals-content" contenteditable="true" data-placeholder="Escreve os teus grandes objetivos aqui..."></div>
+        </div>
+    </div>
+
+    <!-- Small Goals Page -->
+    <div id="small-goals" class="page">
+        <div class="page-header">
+            <button class="back-button" onclick="navigateToPage('goals-menu')">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7"/>
+                </svg>
+            </button>
+            <h2 class="page-title">Small Goals</h2>
+        </div>
+        <div class="page-content">
+            <div class="toolbar">
+                <button class="toolbar-btn" onclick="formatText('bold')" title="Negrito">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 4h8a4 4 0 0 1 4 4 4 4 0 0 1-4 4H6zM6 12h9a4 4 0 0 1 4 4 4 4 0 0 1-4 4H6z"/>
+                    </svg>
+                </button>
+                <select class="toolbar-select" onchange="formatText('fontSize', this.value)" title="Tamanho">
+                    <option value="">Tamanho</option>
+                    <option value="1">Pequeno</option>
+                    <option value="3">Normal</option>
+                    <option value="5">Grande</option>
+                    <option value="7">Muito Grande</option>
+                </select>
+                <input type="color" class="toolbar-color" onchange="formatText('foreColor', this.value)" title="Cor do texto" value="#2C2C2C">
+                <div class="toolbar-divider"></div>
+                <button class="toolbar-btn" onclick="formatText('justifyLeft')" title="Alinhar à Esquerda">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="3" y1="12" x2="15" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="formatText('justifyCenter')" title="Alinhar ao Centro">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="6" y1="12" x2="18" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="formatText('justifyRight')" title="Alinhar à Direita">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="9" y1="12" x2="21" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+                <div class="toolbar-divider"></div>
+                <button class="toolbar-btn" onclick="insertTable()" title="Inserir Tabela">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2"/>
+                        <line x1="9" y1="3" x2="9" y2="21"/>
+                        <line x1="15" y1="3" x2="15" y2="21"/>
+                        <line x1="3" y1="9" x2="21" y2="9"/>
+                        <line x1="3" y1="15" x2="21" y2="15"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="insertChecklist()" title="Lista de Tarefas">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 11l3 3L22 4"/>
+                        <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+                    </svg>
+                </button>
+                <div class="toolbar-divider"></div>
+                <button class="toolbar-btn" onclick="openShapeDialog('square')" title="Quadrado">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('rectangle')" title="Retângulo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="6" width="18" height="12" rx="1"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('circle')" title="Círculo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="9"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('ellipse')" title="Elipse">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <ellipse cx="12" cy="12" rx="9" ry="6"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('triangle')" title="Triângulo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L2 22h20L12 2z"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('diamond')" title="Losango">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L22 12L12 22L2 12Z"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('star')" title="Estrela">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L14.5 8.5L21 9.5L16 14L17.5 20.5L12 17L6.5 20.5L8 14L3 9.5L9.5 8.5Z"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('line')" title="Linha">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="notes-container" id="small-goals-content" contenteditable="true" data-placeholder="Escreve os teus pequenos objetivos aqui..."></div>
+        </div>
+    </div>
+
+    <!-- To do List Page -->
+    <div id="todo-list" class="page">
+        <div class="page-header">
+            <button class="back-button" onclick="navigateToPage('goals-menu')">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7"/>
+                </svg>
+            </button>
+            <h2 class="page-title">To do List</h2>
+        </div>
+        <div class="page-content">
+            <div class="toolbar">
+                <button class="toolbar-btn" onclick="formatText('bold')" title="Negrito">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 4h8a4 4 0 0 1 4 4 4 4 0 0 1-4 4H6zM6 12h9a4 4 0 0 1 4 4 4 4 0 0 1-4 4H6z"/>
+                    </svg>
+                </button>
+                <select class="toolbar-select" onchange="formatText('fontSize', this.value)" title="Tamanho">
+                    <option value="">Tamanho</option>
+                    <option value="1">Pequeno</option>
+                    <option value="3">Normal</option>
+                    <option value="5">Grande</option>
+                    <option value="7">Muito Grande</option>
+                </select>
+                <input type="color" class="toolbar-color" onchange="formatText('foreColor', this.value)" title="Cor do texto" value="#2C2C2C">
+                <div class="toolbar-divider"></div>
+                <button class="toolbar-btn" onclick="formatText('justifyLeft')" title="Alinhar à Esquerda">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="3" y1="12" x2="15" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="formatText('justifyCenter')" title="Alinhar ao Centro">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="6" y1="12" x2="18" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="formatText('justifyRight')" title="Alinhar à Direita">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="9" y1="12" x2="21" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+                <div class="toolbar-divider"></div>
+                <button class="toolbar-btn" onclick="insertTable()" title="Inserir Tabela">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2"/>
+                        <line x1="9" y1="3" x2="9" y2="21"/>
+                        <line x1="15" y1="3" x2="15" y2="21"/>
+                        <line x1="3" y1="9" x2="21" y2="9"/>
+                        <line x1="3" y1="15" x2="21" y2="15"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="insertChecklist()" title="Lista de Tarefas">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 11l3 3L22 4"/>
+                        <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+                    </svg>
+                </button>
+                <div class="toolbar-divider"></div>
+                <button class="toolbar-btn" onclick="openShapeDialog('square')" title="Quadrado">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('rectangle')" title="Retângulo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="6" width="18" height="12" rx="1"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('circle')" title="Círculo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="9"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('ellipse')" title="Elipse">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <ellipse cx="12" cy="12" rx="9" ry="6"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('triangle')" title="Triângulo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L2 22h20L12 2z"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('diamond')" title="Losango">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L22 12L12 22L2 12Z"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('star')" title="Estrela">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L14.5 8.5L21 9.5L16 14L17.5 20.5L12 17L6.5 20.5L8 14L3 9.5L9.5 8.5Z"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('line')" title="Linha">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="notes-container" id="todo-list-content" contenteditable="true" data-placeholder="Escreve a tua lista de tarefas aqui..."></div>
+        </div>
+    </div>
+
+    <!-- Finance Page -->
+    <div id="finance" class="page">
+        <div class="page-header">
+            <button class="back-button" onclick="navigateToHome()">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7"/>
+                </svg>
+            </button>
+            <h2 class="page-title">FINANCE</h2>
+        </div>
+        <div class="page-content">
+            <div class="toolbar">
+                <button class="toolbar-btn" onclick="formatText('bold')" title="Negrito">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 4h8a4 4 0 0 1 4 4 4 4 0 0 1-4 4H6zM6 12h9a4 4 0 0 1 4 4 4 4 0 0 1-4 4H6z"/>
+                    </svg>
+                </button>
+                <select class="toolbar-select" onchange="formatText('fontSize', this.value)" title="Tamanho">
+                    <option value="">Tamanho</option>
+                    <option value="1">Pequeno</option>
+                    <option value="3">Normal</option>
+                    <option value="5">Grande</option>
+                    <option value="7">Muito Grande</option>
+                </select>
+                <input type="color" class="toolbar-color" onchange="formatText('foreColor', this.value)" title="Cor do texto" value="#2C2C2C">
+                <div class="toolbar-divider"></div>
+                <button class="toolbar-btn" onclick="formatText('justifyLeft')" title="Alinhar à Esquerda">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="3" y1="12" x2="15" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="formatText('justifyCenter')" title="Alinhar ao Centro">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="6" y1="12" x2="18" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="formatText('justifyRight')" title="Alinhar à Direita">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="9" y1="12" x2="21" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+                <div class="toolbar-divider"></div>
+                <button class="toolbar-btn" onclick="insertTable()" title="Inserir Tabela">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2"/>
+                        <line x1="9" y1="3" x2="9" y2="21"/>
+                        <line x1="15" y1="3" x2="15" y2="21"/>
+                        <line x1="3" y1="9" x2="21" y2="9"/>
+                        <line x1="3" y1="15" x2="21" y2="15"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="insertChecklist()" title="Lista de Tarefas">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 11l3 3L22 4"/>
+                        <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+                    </svg>
+                </button>
+                <div class="toolbar-divider"></div>
+                <button class="toolbar-btn" onclick="openShapeDialog('square')" title="Quadrado">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('rectangle')" title="Retângulo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="6" width="18" height="12" rx="1"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('circle')" title="Círculo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="9"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('ellipse')" title="Elipse">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <ellipse cx="12" cy="12" rx="9" ry="6"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('triangle')" title="Triângulo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L2 22h20L12 2z"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('diamond')" title="Losango">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L22 12L12 22L2 12Z"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('star')" title="Estrela">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L14.5 8.5L21 9.5L16 14L17.5 20.5L12 17L6.5 20.5L8 14L3 9.5L9.5 8.5Z"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('line')" title="Linha">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="notes-container" id="finance-content" contenteditable="true" data-placeholder="Regista as tuas finanças aqui..."></div>
+        </div>
+    </div>
+
+    <!-- Tracker Months Page -->
+    <div id="tracker-months" class="page">
+        <div class="page-header">
+            <button class="back-button" onclick="navigateToHome()">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7"/>
+                </svg>
+            </button>
+            <h2 class="page-title">TRACKER</h2>
+        </div>
+        <div class="page-content">
+            <div class="months-grid">
+                <div class="month-card" data-month="january">Janeiro</div>
+                <div class="month-card" data-month="february">Fevereiro</div>
+                <div class="month-card" data-month="march">Março</div>
+                <div class="month-card" data-month="april">Abril</div>
+                <div class="month-card" data-month="may">Maio</div>
+                <div class="month-card" data-month="june">Junho</div>
+                <div class="month-card" data-month="july">Julho</div>
+                <div class="month-card" data-month="august">Agosto</div>
+                <div class="month-card" data-month="september">Setembro</div>
+                <div class="month-card" data-month="october">Outubro</div>
+                <div class="month-card" data-month="november">Novembro</div>
+                <div class="month-card" data-month="december">Dezembro</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Month Pages Template -->
+    <div id="january" class="page month-page">
+        <div class="page-header">
+            <button class="back-button" onclick="navigateToPage('tracker-months')">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7"/>
+                </svg>
+            </button>
+            <h2 class="page-title">Janeiro</h2>
+        </div>
+        <div class="page-content">
+            <div class="toolbar">
+                <button class="toolbar-btn" onclick="formatText('bold')" title="Negrito">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 4h8a4 4 0 0 1 4 4 4 4 0 0 1-4 4H6zM6 12h9a4 4 0 0 1 4 4 4 4 0 0 1-4 4H6z"/>
+                    </svg>
+                </button>
+                <select class="toolbar-select" onchange="formatText('fontSize', this.value)" title="Tamanho">
+                    <option value="">Tamanho</option>
+                    <option value="1">Pequeno</option>
+                    <option value="3">Normal</option>
+                    <option value="5">Grande</option>
+                    <option value="7">Muito Grande</option>
+                </select>
+                <input type="color" class="toolbar-color" onchange="formatText('foreColor', this.value)" title="Cor do texto" value="#2C2C2C">
+                <div class="toolbar-divider"></div>
+                <button class="toolbar-btn" onclick="formatText('justifyLeft')" title="Alinhar à Esquerda">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="3" y1="12" x2="15" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="formatText('justifyCenter')" title="Alinhar ao Centro">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="6" y1="12" x2="18" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="formatText('justifyRight')" title="Alinhar à Direita">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="9" y1="12" x2="21" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+                <div class="toolbar-divider"></div>
+                <button class="toolbar-btn" onclick="insertTable()" title="Inserir Tabela">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2"/>
+                        <line x1="9" y1="3" x2="9" y2="21"/>
+                        <line x1="15" y1="3" x2="15" y2="21"/>
+                        <line x1="3" y1="9" x2="21" y2="9"/>
+                        <line x1="3" y1="15" x2="21" y2="15"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="insertChecklist()" title="Lista de Tarefas">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 11l3 3L22 4"/>
+                        <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+                    </svg>
+                </button>
+                <div class="toolbar-divider"></div>
+                <button class="toolbar-btn" onclick="openShapeDialog('square')" title="Quadrado">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('rectangle')" title="Retângulo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="6" width="18" height="12" rx="1"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('circle')" title="Círculo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="9"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('ellipse')" title="Elipse">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <ellipse cx="12" cy="12" rx="9" ry="6"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('triangle')" title="Triângulo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L2 22h20L12 2z"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('diamond')" title="Losango">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L22 12L12 22L2 12Z"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('star')" title="Estrela">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L14.5 8.5L21 9.5L16 14L17.5 20.5L12 17L6.5 20.5L8 14L3 9.5L9.5 8.5Z"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('line')" title="Linha">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="notes-container" id="january-content" contenteditable="true" data-placeholder="Escreve as tuas notas de Janeiro aqui..."></div>
+        </div>
+    </div>
+
+    <!-- Other Month Pages - Generated dynamically via JavaScript -->
+    <div id="february" class="page month-page" style="display:none;"></div>
+    <div id="march" class="page month-page" style="display:none;"></div>
+    <div id="april" class="page month-page" style="display:none;"></div>
+    <div id="may" class="page month-page" style="display:none;"></div>
+    <div id="june" class="page month-page" style="display:none;"></div>
+    <div id="july" class="page month-page" style="display:none;"></div>
+    <div id="august" class="page month-page" style="display:none;"></div>
+    <div id="september" class="page month-page" style="display:none;"></div>
+    <div id="october" class="page month-page" style="display:none;"></div>
+    <div id="november" class="page month-page" style="display:none;"></div>
+    <div id="december" class="page month-page" style="display:none;"></div>
+
+    <!-- Vault Page -->
+    <div id="vault" class="page">
+        <div class="page-header">
+            <button class="back-button" onclick="navigateToHome()">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7"/>
+                </svg>
+            </button>
+            <h2 class="page-title">VAULT</h2>
+        </div>
+        <div class="page-content">
+            <div class="toolbar">
+                <button class="toolbar-btn" onclick="formatText('bold')" title="Negrito">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 4h8a4 4 0 0 1 4 4 4 4 0 0 1-4 4H6zM6 12h9a4 4 0 0 1 4 4 4 4 0 0 1-4 4H6z"/>
+                    </svg>
+                </button>
+                <select class="toolbar-select" onchange="formatText('fontSize', this.value)" title="Tamanho">
+                    <option value="">Tamanho</option>
+                    <option value="1">Pequeno</option>
+                    <option value="3">Normal</option>
+                    <option value="5">Grande</option>
+                    <option value="7">Muito Grande</option>
+                </select>
+                <input type="color" class="toolbar-color" onchange="formatText('foreColor', this.value)" title="Cor do texto" value="#2C2C2C">
+                <div class="toolbar-divider"></div>
+                <button class="toolbar-btn" onclick="formatText('justifyLeft')" title="Alinhar à Esquerda">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="3" y1="12" x2="15" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="formatText('justifyCenter')" title="Alinhar ao Centro">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="6" y1="12" x2="18" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="formatText('justifyRight')" title="Alinhar à Direita">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="9" y1="12" x2="21" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+                <div class="toolbar-divider"></div>
+                <button class="toolbar-btn" onclick="insertTable()" title="Inserir Tabela">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2"/>
+                        <line x1="9" y1="3" x2="9" y2="21"/>
+                        <line x1="15" y1="3" x2="15" y2="21"/>
+                        <line x1="3" y1="9" x2="21" y2="9"/>
+                        <line x1="3" y1="15" x2="21" y2="15"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="insertChecklist()" title="Lista de Tarefas">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 11l3 3L22 4"/>
+                        <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+                    </svg>
+                </button>
+                <div class="toolbar-divider"></div>
+                <button class="toolbar-btn" onclick="openShapeDialog('square')" title="Quadrado">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('rectangle')" title="Retângulo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="6" width="18" height="12" rx="1"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('circle')" title="Círculo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="9"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('ellipse')" title="Elipse">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <ellipse cx="12" cy="12" rx="9" ry="6"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('triangle')" title="Triângulo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L2 22h20L12 2z"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('diamond')" title="Losango">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L22 12L12 22L2 12Z"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('star')" title="Estrela">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L14.5 8.5L21 9.5L16 14L17.5 20.5L12 17L6.5 20.5L8 14L3 9.5L9.5 8.5Z"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('line')" title="Linha">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="notes-container" id="vault-content" contenteditable="true" data-placeholder="Guarda as tuas notas privadas aqui..."></div>
+        </div>
+    </div>
+
+    <!-- Books Page -->
+    <div id="books" class="page">
+        <div class="page-header">
+            <button class="back-button" onclick="navigateToHome()">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7"/>
+                </svg>
+            </button>
+            <h2 class="page-title">BOOKS</h2>
+        </div>
+        <div class="page-content">
+            <div class="toolbar">
+                <button class="toolbar-btn" onclick="formatText('bold')" title="Negrito">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 4h8a4 4 0 0 1 4 4 4 4 0 0 1-4 4H6zM6 12h9a4 4 0 0 1 4 4 4 4 0 0 1-4 4H6z"/>
+                    </svg>
+                </button>
+                <select class="toolbar-select" onchange="formatText('fontSize', this.value)" title="Tamanho">
+                    <option value="">Tamanho</option>
+                    <option value="1">Pequeno</option>
+                    <option value="3">Normal</option>
+                    <option value="5">Grande</option>
+                    <option value="7">Muito Grande</option>
+                </select>
+                <input type="color" class="toolbar-color" onchange="formatText('foreColor', this.value)" title="Cor do texto" value="#2C2C2C">
+                <div class="toolbar-divider"></div>
+                <button class="toolbar-btn" onclick="formatText('justifyLeft')" title="Alinhar à Esquerda">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="3" y1="12" x2="15" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="formatText('justifyCenter')" title="Alinhar ao Centro">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="6" y1="12" x2="18" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="formatText('justifyRight')" title="Alinhar à Direita">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="9" y1="12" x2="21" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+                <div class="toolbar-divider"></div>
+                <button class="toolbar-btn" onclick="insertTable()" title="Inserir Tabela">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2"/>
+                        <line x1="9" y1="3" x2="9" y2="21"/>
+                        <line x1="15" y1="3" x2="15" y2="21"/>
+                        <line x1="3" y1="9" x2="21" y2="9"/>
+                        <line x1="3" y1="15" x2="21" y2="15"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="insertChecklist()" title="Lista de Tarefas">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 11l3 3L22 4"/>
+                        <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+                    </svg>
+                </button>
+                <div class="toolbar-divider"></div>
+                <button class="toolbar-btn" onclick="openShapeDialog('square')" title="Quadrado">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('rectangle')" title="Retângulo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="6" width="18" height="12" rx="1"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('circle')" title="Círculo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="9"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('ellipse')" title="Elipse">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <ellipse cx="12" cy="12" rx="9" ry="6"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('triangle')" title="Triângulo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L2 22h20L12 2z"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('diamond')" title="Losango">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L22 12L12 22L2 12Z"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('star')" title="Estrela">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L14.5 8.5L21 9.5L16 14L17.5 20.5L12 17L6.5 20.5L8 14L3 9.5L9.5 8.5Z"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('line')" title="Linha">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="notes-container" id="books-content" contenteditable="true" data-placeholder="Regista os livros que leste ou queres ler aqui..."></div>
+        </div>
+    </div>
+
+    <!-- Notes Page -->
+    <div id="notes" class="page">
+        <div class="page-header">
+            <button class="back-button" onclick="navigateToHome()">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7"/>
+                </svg>
+            </button>
+            <h2 class="page-title">NOTES</h2>
+        </div>
+        <div class="page-content">
+            <div class="toolbar">
+                <button class="toolbar-btn" onclick="formatText('bold')" title="Negrito">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 4h8a4 4 0 0 1 4 4 4 4 0 0 1-4 4H6zM6 12h9a4 4 0 0 1 4 4 4 4 0 0 1-4 4H6z"/>
+                    </svg>
+                </button>
+                <select class="toolbar-select" onchange="formatText('fontSize', this.value)" title="Tamanho">
+                    <option value="">Tamanho</option>
+                    <option value="1">Pequeno</option>
+                    <option value="3">Normal</option>
+                    <option value="5">Grande</option>
+                    <option value="7">Muito Grande</option>
+                </select>
+                <input type="color" class="toolbar-color" onchange="formatText('foreColor', this.value)" title="Cor do texto" value="#2C2C2C">
+                <div class="toolbar-divider"></div>
+                <button class="toolbar-btn" onclick="formatText('justifyLeft')" title="Alinhar à Esquerda">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="3" y1="12" x2="15" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="formatText('justifyCenter')" title="Alinhar ao Centro">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="6" y1="12" x2="18" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="formatText('justifyRight')" title="Alinhar à Direita">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="9" y1="12" x2="21" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+                <div class="toolbar-divider"></div>
+                <button class="toolbar-btn" onclick="insertTable()" title="Inserir Tabela">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2"/>
+                        <line x1="9" y1="3" x2="9" y2="21"/>
+                        <line x1="15" y1="3" x2="15" y2="21"/>
+                        <line x1="3" y1="9" x2="21" y2="9"/>
+                        <line x1="3" y1="15" x2="21" y2="15"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="insertChecklist()" title="Lista de Tarefas">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 11l3 3L22 4"/>
+                        <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+                    </svg>
+                </button>
+                <div class="toolbar-divider"></div>
+                <button class="toolbar-btn" onclick="openShapeDialog('square')" title="Quadrado">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('rectangle')" title="Retângulo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="6" width="18" height="12" rx="1"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('circle')" title="Círculo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="9"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('ellipse')" title="Elipse">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <ellipse cx="12" cy="12" rx="9" ry="6"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('triangle')" title="Triângulo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L2 22h20L12 2z"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('diamond')" title="Losango">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L22 12L12 22L2 12Z"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('star')" title="Estrela">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L14.5 8.5L21 9.5L16 14L17.5 20.5L12 17L6.5 20.5L8 14L3 9.5L9.5 8.5Z"/>
+                    </svg>
+                </button>
+                <button class="toolbar-btn" onclick="openShapeDialog('line')" title="Linha">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="notes-container" id="notes-content" contenteditable="true" data-placeholder="Escreve as tuas notas aqui..."></div>
+        </div>
+    </div>
+
+
+    <script src="shapes.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
